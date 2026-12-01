@@ -1,6 +1,6 @@
 // StarTimer landing page interactions
 // Replace the URL below with your actual installer/download URL.
-const STARTIMER_DOWNLOAD_URL = "https://www.mediafire.com/file/bja838r9uonla32/StarTimer-Setup.exe/file"; // Example: "https://www.mediafire.com/file/vm3nbd5o04yxs5u/StarTimer.zip/file"
+const STARTIMER_DOWNLOAD_URL = "https://www.mediafire.com/file/czsppi1m34gnmq0/StarTimer-Setup.exe/file"; // Example: "https://www.mediafire.com/file/vm3nbd5o04yxs5u/StarTimer.zip/file"
 
 const menuButton = document.querySelector(".menu-toggle");
 const navLinks = document.querySelector(".nav-links");
